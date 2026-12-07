@@ -42,6 +42,8 @@
         <div class="field"><label for="e-phone">Phone</label><input id="e-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required><p class="err" hidden></p></div>
       </div>
       <fieldset class="field"><legend>What needs cleaning?</legend><div class="chips"><label><input type="radio" name="service" value="House washing"><span>House washing</span></label><label><input type="radio" name="service" value="Soft washing"><span>Soft washing</span></label><label><input type="radio" name="service" value="Deck cleaning"><span>Deck cleaning</span></label><label><input type="radio" name="service" value="Fence cleaning"><span>Fence cleaning</span></label><label><input type="radio" name="service" value="Patio &amp; paver cleaning"><span>Patio &amp; paver cleaning</span></label><label><input type="radio" name="service" value="Concrete cleaning"><span>Concrete cleaning</span></label></div><p class="err" hidden></p></fieldset>
+      <details class="note"><summary><span class="plus" aria-hidden="true">+</span>Add a personal message <span class="muted">(optional)</span></summary>
+        <div class="field"><label class="sr" for="e-det">Your message to Mike</label><textarea id="e-det" name="details" maxlength="1000" placeholder="Tell Mike about your project: size of the house, problem areas, best time to reach you"></textarea></div></details>
       <button class="btn btn-blue" type="submit">Next step <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </div>
     <div data-step="2" hidden>
@@ -50,7 +52,6 @@
         <div class="field"><label for="e-type">Property</label><select id="e-type" name="property"><option>House</option><option>Townhouse</option><option>Business</option></select></div>
       </div>
       <div class="field"><label for="e-email">Email <span class="muted">(optional)</span></label><input id="e-email" name="email" type="email" autocomplete="email"><p class="err" hidden></p></div>
-      <div class="field"><label for="e-det">Anything Mike should know? <span class="muted">(optional)</span></label><textarea id="e-det" name="details" placeholder="Size of the house, problem areas, best time to reach you"></textarea></div>
       <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn btn-blue" type="submit">Send my request <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <button class="back" type="button">Back</button>

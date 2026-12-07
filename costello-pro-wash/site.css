@@ -362,3 +362,14 @@ a.cell:hover span{text-decoration-color:currentColor}
 .worktabs .gal-note{color:var(--mut-l)}
 @media (max-width:640px){.worktabs .gal{columns:2 140px;column-gap:10px}.worktabs .gal button{margin-bottom:10px}.tabpanel.clipped .gal>button:nth-child(n+7){display:none}}
 @media (max-width:640px){.tabs{gap:0;overflow:visible}.tabs [role=tab]{flex:1;justify-content:center;font-size:20px;gap:6px}.tabs [role=tab] span{font-size:12px}}
+
+/* estimate form: optional personal message */
+.est .note{margin:2px 0 14px}
+.est .note summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--ink);padding:6px 0;min-height:44px}
+.est .note summary::-webkit-details-marker{display:none}
+.est .note summary .muted{font-weight:400;color:var(--mut-l)}
+.est .note .plus{display:grid;place-items:center;width:24px;height:24px;border:1.5px solid var(--ink);font-weight:700;line-height:1;transition:transform .15s}
+.est .note[open] .plus{font-size:0}.est .note[open] .plus::before{content:"\2212";font-size:16px}
+.est .note summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.est .note .field{margin:8px 0 0}
+.est .note textarea{min-height:104px}
