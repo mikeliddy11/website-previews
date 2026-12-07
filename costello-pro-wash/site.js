@@ -155,6 +155,35 @@
   if (more) more.addEventListener("click", function () { shown += 12; renderRv(); });
   if (rvs.length) renderRv();
 
+  /* ---------- before & after / gallery tabs ---------- */
+  var tabs = $$(".tabs [role=tab]");
+  var pick = function (t, focus) {
+    tabs.forEach(function (x) {
+      var on = x === t;
+      x.setAttribute("aria-selected", on ? "true" : "false");
+      x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) t.focus();
+  };
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { pick(t); });
+    t.addEventListener("keydown", function (ev) {
+      var d = ev.key === "ArrowRight" ? 1 : ev.key === "ArrowLeft" ? -1 : 0;
+      if (d) { ev.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+  $$(".tabpanel [data-more]").forEach(function (b) {
+    b.addEventListener("click", function () { b.closest(".tabpanel").classList.remove("clipped"); });
+  });
+  $$(".worktabs .filters button").forEach(function (b) {
+    b.addEventListener("click", function () { b.closest(".tabpanel").classList.remove("clipped"); });
+  });
+  var gal = document.getElementById("tab-gal");
+  var toWork = function () { if (gal && location.hash === "#work") pick(gal); };
+  $$('a[href$="#work"]').forEach(function (a) { a.addEventListener("click", function () { if (gal) pick(gal); }); });
+  window.addEventListener("hashchange", toWork); toWork();
+
   /* ---------- reveal ---------- */
   if ("IntersectionObserver" in window && !reduce) {
     document.documentElement.classList.add("reveal-on");

@@ -342,3 +342,23 @@ a.cell:hover span{text-decoration-color:currentColor}
 @media (max-width:640px){.rv-write-link{margin-left:0}}
 .score .rv-write{white-space:nowrap}
 @media (max-width:640px){.score{flex-direction:column;align-items:flex-start;gap:14px}.score .rv-write{width:100%;justify-content:center}}
+
+/* before & after / gallery tabs (home) */
+.worktabs{margin-top:clamp(48px,6vw,88px);scroll-margin-top:96px}
+.tabs{display:flex;gap:clamp(18px,3vw,40px);border-bottom:1px solid var(--rule-l);margin-bottom:clamp(24px,3vw,36px);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs [role=tab]{appearance:none;background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-1px;padding:14px 0 12px;cursor:pointer;font:inherit;font-weight:900;font-style:italic;font-stretch:72%;text-transform:uppercase;font-size:clamp(22px,2.4vw,30px);line-height:1;color:var(--mut-l);white-space:nowrap;display:flex;align-items:baseline;gap:8px}
+.tabs [role=tab] span{font-style:normal;font-stretch:100%;font-weight:700;font-size:13px;letter-spacing:.04em;color:var(--mut-l)}
+.tabs [role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:var(--blue)}
+.tabs [role=tab]:hover{color:var(--ink)}
+.tabs [role=tab]:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.worktabs .pairs{margin-top:0}
+.tabpanel.clipped .pair:nth-child(n+4){display:none}
+.tabpanel.clipped .gal>button:nth-child(n+9){display:none}
+.tabpanel .more{margin-top:28px}
+.tabpanel:not(.clipped) .more{display:none}
+.worktabs .filters button{color:var(--ink);border-color:#cfcfcf}
+.worktabs .filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.worktabs .gal-note{color:var(--mut-l)}
+@media (max-width:640px){.worktabs .gal{columns:2 140px;column-gap:10px}.worktabs .gal button{margin-bottom:10px}.tabpanel.clipped .gal>button:nth-child(n+7){display:none}}
+@media (max-width:640px){.tabs{gap:0;overflow:visible}.tabs [role=tab]{flex:1;justify-content:center;font-size:20px;gap:6px}.tabs [role=tab] span{font-size:12px}}
