@@ -328,3 +328,17 @@ dialog.lb::backdrop{background:rgba(0,0,0,.88)}
   .hero-full .hero-bg::after{background:linear-gradient(180deg,rgba(16,16,16,.55) 0%,rgba(16,16,16,.72) 38%,rgba(16,16,16,.92) 62%,#101010 min(100%,760px))}
   .hero-full .est{max-width:none;justify-self:stretch}
 }
+
+/* review links */
+a.cell{color:inherit;text-decoration:none;transition:color .15s}
+a.cell:hover b,a.cell:focus-visible b{color:var(--blue)}
+a.cell span{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .15s}
+a.cell:hover span{text-decoration-color:currentColor}
+#reviews{scroll-margin-top:60px}
+.score .rv-write{margin-top:18px;gap:10px}
+.score .rv-write svg{width:16px;height:16px}
+.rv-write-link{margin-left:auto;font-weight:700;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+.rv-write-link .arrow{width:16px;height:16px}
+@media (max-width:640px){.rv-write-link{margin-left:0}}
+.score .rv-write{white-space:nowrap}
+@media (max-width:640px){.score{flex-direction:column;align-items:flex-start;gap:14px}.score .rv-write{width:100%;justify-content:center}}
