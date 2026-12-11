@@ -22,3 +22,4 @@ Static demo sites for local service businesses, served with GitHub Pages.
 Each site has a home page, a quote form pop-up, and one page per service area in `areas/`.
 Quote requests go to the Website Leads server, which saves them and alerts the business. If that call fails twice, the form opens a text message to the business instead.
 | Pressure Cleaning of the Palm Beaches | pressure-cleaning-palm-beaches | West Palm Beach area, FL |
+| New Grass Life LLC | new-grass-life | Charlotte, NC |
