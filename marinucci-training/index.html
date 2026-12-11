@@ -74,7 +74,7 @@ button:disabled{opacity:.6}
 .progs h2,.coach h2,.gallery h2,.end h2{font:800 clamp(32px,4.4vw,50px)/.95 var(--display);text-transform:uppercase;margin:0 0 26px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .prog{background:var(--paper);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
-.prog img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.prog img{aspect-ratio:4/3;object-fit:cover;width:100%}
 .prog .in{padding:20px 22px 24px}
 .prog h3{font:700 30px/1 var(--display);text-transform:uppercase;margin:0 0 4px}
 .prog .when{font-weight:600;color:var(--red);margin:0 0 10px}
@@ -90,7 +90,7 @@ blockquote{margin:0 0 18px;padding:0 0 0 18px;border-left:4px solid var(--red);f
 
 /* gallery */
 .gallery{padding:0 0 60px}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gl{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}.flow{padding-left:22px;margin:16px 0 0}.flow li{margin-bottom:10px}.strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.strip figure{margin:0}.strip figcaption{font-size:14px;color:var(--steel);margin-top:6px}
 .strip img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;width:100%}
 
 /* end */
@@ -104,7 +104,7 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
 .bar{display:none}
 @media (max-width:860px){
   .hero{padding:20px 0 40px}
-  .hero .wrap,.coach .wrap,.end .wrap,.grid2{grid-template-columns:1fr}
+  .hero .wrap,.coach .wrap,.end .wrap,.grid2,.gl{grid-template-columns:1fr}
   .photo-hero img{aspect-ratio:4/3;object-position:center 12%}
   .photo-hero figcaption{display:none}
   .mark{font-size:21px}
@@ -117,7 +117,6 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
   .day{min-height:86px;padding:8px 4px;text-align:center}
   .day b{font-size:15px}.day .t{font-size:18px}.day .k{display:none}
   .lede{font-size:17px}
-  .strip{grid-template-columns:1fr 1fr}.strip img:last-child{display:none}
   .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px 12px;background:var(--ink)}
   .bar a{flex:1;text-align:center;text-decoration:none;font:700 18px var(--display);text-transform:uppercase;padding:13px 8px;border-radius:8px;background:var(--red);color:#fff}
   .bar a.alt{background:transparent;border:1px solid #ffffff66}
@@ -181,7 +180,7 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
   <h2 id="pg">Two ways to train with Ryan</h2>
   <div class="grid2">
     <article class="prog">
-      <img src="img/adult-lunge.jpg" width="720" height="1216" alt="An adult group member doing a lateral lunge drill" loading="lazy">
+      <img src="img/adult-deadlift.jpg" width="720" height="1127" style="object-position:center 30%" alt="A member of Ryan's 6:30 AM adult group deadlifting a loaded barbell" loading="lazy">
       <div class="in">
         <h3>Adult Performance</h3>
         <p class="when">Mon · Wed · Fri at 6:30 AM, small group</p>
@@ -191,7 +190,7 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
       </div>
     </article>
     <article class="prog">
-      <img src="img/jump.jpg" width="720" height="1280" alt="An athlete jumping high during a speed and power session" loading="lazy">
+      <img src="img/coach-sprint.jpg" width="720" height="928" style="object-position:center top" alt="Coach Ryan Marinucci demonstrating a sprint warm-up drill for a young athlete" loading="lazy">
       <div class="in">
         <h3>Athlete Training</h3>
         <p class="when">Speed · Strength · Explosiveness</p>
@@ -204,7 +203,7 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
 </div></section>
 
 <section class="coach" aria-labelledby="ch"><div class="wrap">
-  <figure class="pf"><img src="img/coach-sprint.jpg" width="720" height="928" alt="Coach Ryan Marinucci demonstrating a sprint warm-up drill for a young athlete" loading="lazy"><figcaption>Ryan walking an athlete through a sprint warm-up</figcaption></figure>
+  <figure class="pf"><img src="img/bracing.jpg" width="720" height="1088" style="object-position:center 20%" alt="Coach Ryan Marinucci explaining how to brace the core before a lift" loading="lazy"><figcaption>Ryan breaking down core bracing for his followers</figcaption></figure>
   <div>
     <h2 id="ch">Coached by Ryan</h2>
     <p>Ryan Marinucci is a sports performance coach at Takeover Sports Performance in Warminster, where he joined the staff after gaining experience with Temple Football. He trains the way he coaches: speed sessions, jumps and heavy, well-braced lifts, and he shares what he learns along the way.</p>
@@ -213,12 +212,20 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
   </div>
 </div></section>
 
-<section class="gallery" aria-labelledby="gl"><div class="wrap">
-  <h2 id="gl">Inside the sessions</h2>
+<section class="gallery" aria-labelledby="gl"><div class="wrap gl">
+  <div>
+    <h2 id="gl">Inside the sessions</h2>
+    <p>Every session follows a plan, the same way Ryan writes up his own training:</p>
+    <ol class="flow">
+      <li><b>Warm-up and prep.</b> Ground series, mobility and change of direction.</li>
+      <li><b>Speed and power.</b> Sprints and jumps while you're fresh.</li>
+      <li><b>Strength.</b> Big lifts coached rep by rep, with proper bracing.</li>
+      <li><b>Accessory work.</b> The smaller movements that keep you balanced and healthy.</li>
+    </ol>
+  </div>
   <div class="strip">
-    <img src="img/coach-1on1.jpg" width="720" height="928" alt="Ryan spotting an athlete on the bench press during one-on-one training" loading="lazy">
-    <img src="img/adult-deadlift.jpg" width="720" height="1127" alt="A member of Ryan's 6:30 AM adult group deadlifting" loading="lazy">
-    <img src="img/warmup.jpg" width="720" height="679" alt="Ryan leading a warm-up drill with athletes" loading="lazy">
+    <figure><img src="img/coach-1on1.jpg" width="720" height="928" alt="Ryan spotting an athlete on the bench press during one-on-one training" loading="lazy"><figcaption>One-on-one strength work</figcaption></figure>
+    <figure><img src="img/landmine.jpg" width="720" height="1152" style="object-position:center 40%" alt="An athlete lifting a loaded barbell at Takeover Sports Performance" loading="lazy"><figcaption>Barbell technique work</figcaption></figure>
   </div>
 </div></section>
 
