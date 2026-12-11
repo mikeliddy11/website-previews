@@ -84,13 +84,13 @@ button:disabled{opacity:.6}
 /* coach */
 .coach{padding:10px 0 60px}
 .coach .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
-.coach img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.pf{margin:0}.coach img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%}.pf figcaption{font-size:13px;color:var(--steel);margin-top:6px}
 blockquote{margin:0 0 18px;padding:0 0 0 18px;border-left:4px solid var(--red);font-size:19px}
 .coach cite{display:block;font-style:normal;color:var(--steel);font-size:15px;margin-top:6px}
 
 /* gallery */
 .gallery{padding:0 0 60px}
-.strip{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:820px}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .strip img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;width:100%}
 
 /* end */
@@ -105,7 +105,7 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
 @media (max-width:860px){
   .hero{padding:20px 0 40px}
   .hero .wrap,.coach .wrap,.end .wrap,.grid2{grid-template-columns:1fr}
-  .photo-hero img{aspect-ratio:16/10;object-position:center 35%}
+  .photo-hero img{aspect-ratio:4/3;object-position:center 12%}
   .photo-hero figcaption{display:none}
   .mark{font-size:21px}
   .top a.ig{font-size:13px;padding:7px 10px}
@@ -117,6 +117,7 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
   .day{min-height:86px;padding:8px 4px;text-align:center}
   .day b{font-size:15px}.day .t{font-size:18px}.day .k{display:none}
   .lede{font-size:17px}
+  .strip{grid-template-columns:1fr 1fr}.strip img:last-child{display:none}
   .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px 12px;background:var(--ink)}
   .bar a{flex:1;text-align:center;text-decoration:none;font:700 18px var(--display);text-transform:uppercase;padding:13px 8px;border-radius:8px;background:var(--red);color:#fff}
   .bar a.alt{background:transparent;border:1px solid #ffffff66}
@@ -156,8 +157,8 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
     </form>
   </div>
   <figure class="photo-hero">
-    <img src="img/adult-deadlift.jpg" width="720" height="1127" alt="A member of Ryan's 6:30 AM adult group deadlifting a loaded barbell at Takeover Sports Performance" fetchpriority="high">
-    <figcaption>The 6:30 AM adult crew, building strength one session at a time.</figcaption>
+    <img src="img/ryan-portrait.jpg" width="1100" height="1349" alt="Coach Ryan Marinucci at Takeover Sports Performance in Warminster" fetchpriority="high">
+    <figcaption>Coach Ryan Marinucci · Photo: Visions By JG</figcaption>
   </figure>
 </div></section>
 
@@ -203,10 +204,10 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
 </div></section>
 
 <section class="coach" aria-labelledby="ch"><div class="wrap">
-  <img src="img/bracing.jpg" width="720" height="1088" alt="Coach Ryan Marinucci explaining core bracing on a bench" loading="lazy">
+  <figure class="pf"><img src="img/coach-sprint.jpg" width="720" height="928" alt="Coach Ryan Marinucci demonstrating a sprint warm-up drill for a young athlete" loading="lazy"><figcaption>Ryan walking an athlete through a sprint warm-up</figcaption></figure>
   <div>
     <h2 id="ch">Coached by Ryan</h2>
-    <p>Ryan Marinucci is a sports performance coach at Takeover Sports Performance in Warminster. He trains the way he coaches: speed sessions, jumps and heavy, well-braced lifts, and he shares what he learns along the way.</p>
+    <p>Ryan Marinucci is a sports performance coach at Takeover Sports Performance in Warminster, where he joined the staff after gaining experience with Temple Football. He trains the way he coaches: speed sessions, jumps and heavy, well-braced lifts, and he shares what he learns along the way.</p>
     <blockquote>“Whether it's getting stronger in the weight room, improving speed and endurance, or simply becoming healthier and more confident, helping others make progress is my top priority.”<cite>Ryan Marinucci</cite></blockquote>
     <blockquote>“Before worrying about adding more weight to the bar, learn how to create tension, brace properly, and control your breathing.”<cite>Ryan, on core bracing</cite></blockquote>
   </div>
@@ -215,7 +216,8 @@ footer{padding:26px 0 90px;color:var(--steel);font-size:14px}
 <section class="gallery" aria-labelledby="gl"><div class="wrap">
   <h2 id="gl">Inside the sessions</h2>
   <div class="strip">
-    <img src="img/landmine.jpg" width="720" height="1152" alt="Barbell training at Takeover Sports Performance" loading="lazy">
+    <img src="img/coach-1on1.jpg" width="720" height="928" alt="Ryan spotting an athlete on the bench press during one-on-one training" loading="lazy">
+    <img src="img/adult-deadlift.jpg" width="720" height="1127" alt="A member of Ryan's 6:30 AM adult group deadlifting" loading="lazy">
     <img src="img/warmup.jpg" width="720" height="679" alt="Ryan leading a warm-up drill with athletes" loading="lazy">
   </div>
 </div></section>
